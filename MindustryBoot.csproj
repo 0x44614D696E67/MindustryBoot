@@ -16,7 +16,13 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
   <ItemGroup>
+    <None Remove="Controls\ItemShow.xaml" />
     <None Remove="Pages\DownloadPage.xaml" />
+    <None Remove="Pages\SubPages\Downloads\DownloadGamePage.xaml" />
+    <None Remove="Pages\SubPages\Downloads\DownloadJavaPage.xaml" />
+    <None Remove="Pages\SubPages\Downloads\DownloadMapPage.xaml" />
+    <None Remove="Pages\SubPages\Downloads\DownloadModPage.xaml" />
+    <None Remove="Pages\SubPages\Downloads\DownloadRecommendPage.xaml" />
   </ItemGroup>
 
   <ItemGroup>
@@ -58,7 +64,37 @@
     <PackageReference Include="Microsoft.Windows.SDK.BuildTools.WinApp" Version="*" />
   </ItemGroup>
   <ItemGroup>
+    <Page Update="Pages\SubPages\Downloads\DownloadRecommendPage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+  </ItemGroup>
+  <ItemGroup>
+    <Page Update="Pages\SubPages\Downloads\DownloadJavaPage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+  </ItemGroup>
+  <ItemGroup>
+    <Page Update="Pages\SubPages\Downloads\DownloadMapPage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+  </ItemGroup>
+  <ItemGroup>
+    <Page Update="Pages\SubPages\Downloads\DownloadModPage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+  </ItemGroup>
+  <ItemGroup>
     <Page Update="Pages\DownloadPage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+  </ItemGroup>
+  <ItemGroup>
+    <Page Update="Pages\SubPages\Downloads\DownloadGamePage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+  </ItemGroup>
+  <ItemGroup>
+    <Page Update="Controls\ItemShow.xaml">
       <Generator>MSBuild:Compile</Generator>
     </Page>
   </ItemGroup>
